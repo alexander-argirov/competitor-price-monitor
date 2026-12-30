@@ -1,0 +1,54 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: prices
+      POSTGRES_USER: priceuser
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - price_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U priceuser -d prices"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://priceuser@db:5432/prices
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:${PRICE_MONITOR_PORT:-8000}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+  scheduler:
+    build: .
+    profiles: ["schedule-demo"]
+    environment:
+      DATABASE_URL: postgresql://priceuser@db:5432/prices
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    command: ["python", "daily_job.py", "--watch", "--use-configured-db"]
+    volumes:
+      - daily_reports:/app/output
+    depends_on:
+      db:
+        condition: service_healthy
+  open-prices-scheduler:
+    build: .
+    profiles: ["schedule-open-prices"]
+    environment:
+      DATABASE_URL: postgresql://priceuser@db:5432/prices
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      OPEN_PRICES_CONTACT: ${OPEN_PRICES_CONTACT:-}
+    command: ["python", "-B", "open_prices_daily.py"]
+    restart: "on-failure:3"
+    volumes:
+      - real_price_reports:/app/output
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  price_data:
+  daily_reports:
+  real_price_reports:

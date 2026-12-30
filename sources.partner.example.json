@@ -1,0 +1,5 @@
+{
+  "sources": [
+    {"shop":"jar-computers", "type":"jar_partner", "authorized":false, "currency":"UNCONFIRMED", "category_id":null, "max_pages":20, "stock_map":{}}
+  ]
+}

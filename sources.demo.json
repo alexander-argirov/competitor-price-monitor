@@ -1,0 +1,7 @@
+{
+  "sources": [
+    {"shop":"byte-shop", "type":"fixture", "path":"fixtures/byte-shop-latest.html"},
+    {"shop":"gear-shop", "type":"fixture", "path":"fixtures/gear-shop-latest.html"},
+    {"shop":"pc-shop", "type":"fixture", "path":"fixtures/pc-shop-latest.html"}
+  ]
+}
