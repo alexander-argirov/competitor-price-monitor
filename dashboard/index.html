@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Price Monitor | Market observations</title>
+  <link rel="stylesheet" href="/dashboard-assets/style.css">
+  <script defer src="/dashboard-assets/chart-data.js"></script>
+  <script defer src="/dashboard-assets/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/dashboard"><span class="mark">P</span><span>Price<span class="brand-accent">Monitor</span><small>Market intelligence</small></span></a>
+    <nav aria-label="Main navigation">
+      <a class="nav-active" href="#overview">Overview</a>
+      <a href="#history">Price history</a>
+      <a href="#records">Observations</a>
+      <a href="/docs">API documentation <span>↗</span></a>
+    </nav>
+    <div class="side-bottom"><span class="source-dot"></span> Open Prices <small>Historical public data · ODbL</small></div>
+  </aside>
+  <main id="overview">
+    <header class="top">
+      <div><p class="eyebrow">Competitor intelligence</p><h1>Price overview</h1><p class="sub">Compare recorded prices across retail locations.</p></div>
+      <div class="top-actions"><span id="status" role="status" class="status">Connecting…</span><button id="refresh" class="primary">Reload saved data</button></div>
+    </header>
+    <section class="notice"><strong>Historical data</strong><span>Prices reflect dated observations, not live offers. Stock and current availability are unknown.</span></section>
+    <form class="query card" id="query-form">
+      <label>Product barcode<input id="barcode" value="3017620422003" required pattern="[0-9]{8,14}" inputmode="numeric"></label>
+      <label>Country code<input id="country" value="FR" required pattern="[A-Z]{2}" maxlength="2"></label>
+      <label>From date<input id="since" type="date" value="2026-01-01" required></label>
+      <button class="primary" type="submit">Load product</button>
+    </form>
+    <div id="error" class="error" role="alert" hidden></div>
+    <section class="product-heading"><div><h2 id="product-name">Product observations</h2><p id="coverage" class="sub">Loading saved observations…</p></div><div class="filters">
+      <label>Retailer<select id="shop"><option value="">All retailers</option></select></label>
+      <label>Pricing basis<select id="basis"><option value="unspecified">Unspecified</option></select></label>
+      <label>Discount<select id="discount"><option value="">All observations</option><option value="no">Regular</option><option value="yes">Discounted</option></select></label>
+    </div></section>
+    <section class="kpis" aria-label="Summary metrics">
+      <article class="card kpi"><span>Observations</span><strong id="count">—</strong><small>Recorded prices</small></article>
+      <article class="card kpi"><span>Retail locations</span><strong id="locations">—</strong><small>Unique store IDs</small></article>
+      <article class="card kpi"><span>Lowest observed</span><strong id="minimum">—</strong><small id="min-date">Within selected filters</small></article>
+      <article class="card kpi"><span>Highest observed</span><strong id="maximum">—</strong><small id="max-date">Within selected filters</small></article>
+    </section>
+    <section class="charts" id="history">
+      <article class="card history"><div class="panel-head"><div><h2>Observed price history</h2><p>Daily median of recorded prices</p></div><div class="chart-controls" role="group" aria-label="Chart time range"><button data-days="30" aria-pressed="false">30D</button><button data-days="90" aria-pressed="false">90D</button><button data-days="180" aria-pressed="false">180D</button><button data-days="0" aria-pressed="true">ALL</button></div></div>
+        <div class="chart-summary"><div><strong id="chart-last">—</strong><span id="chart-last-date">Last observed median</span></div><span id="chart-change" class="chart-change" aria-label="Change over chart period">—</span></div>
+        <div class="plot"><canvas id="chart" role="img" tabindex="0" aria-label="Historical daily median price curve. Use left and right arrow keys to inspect observations."></canvas><div id="chart-tooltip" class="chart-tooltip" role="status" hidden><span id="tip-date"></span><strong id="tip-price"></strong><small id="tip-range"></small><small id="tip-count"></small></div><p id="chart-empty" hidden>No observations in this selection.</p></div>
+        <p class="chart-note">Line connects observed days only; no prices are recorded between them. Range is relative to the latest observation. Different stores may contribute on different dates.</p>
+      </article>
+      <article class="card range"><div class="panel-head"><div><h2>Retailer price ranges</h2><p>Historical minimum to maximum</p></div></div><div id="ranges"></div></article>
+    </section>
+    <section class="card records" id="records">
+      <div class="panel-head records-head"><div><h2>Recorded prices</h2><p id="table-count">—</p></div><div class="filters">
+        <label>View<select id="view"><option value="all">All observations</option><option value="latest">Latest per location (filtered)</option></select></label>
+        <label>Sort<select id="sort"><option value="date">Newest first</option><option value="price">Price: low to high</option><option value="shop">Retailer A–Z</option></select></label>
+        <button id="download" class="secondary">Export CSV</button></div></div>
+      <div class="table-wrap"><table><thead><tr><th>Retailer / location</th><th>Observed date</th><th>Price (EUR)</th><th>Previous (EUR)</th><th>Change (EUR)</th><th>Price type</th><th>Comparison</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <div class="pagination"><span id="page-info"></span><div><button id="prev" class="secondary">Previous</button><button id="next" class="secondary">Next</button></div></div>
+    </section>
+    <footer>Source: <a href="https://prices.openfoodfacts.org/">Open Prices / Open Food Facts</a> (ODbL) · Location data: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Historical observations may be revised or withdrawn.</footer>
+  </main>
+</body>
+</html>

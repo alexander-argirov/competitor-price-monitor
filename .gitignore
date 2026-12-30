@@ -12,4 +12,3 @@ node_modules/
 *.db-wal
 *.db-shm
 output/
-bridge/

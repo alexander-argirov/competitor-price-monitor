@@ -1,0 +1,351 @@
+{
+  "source": "https://prices.openfoodfacts.org/api/v1/prices?currency=EUR&type=PRODUCT&location__osm_address_country_code=FR&product_code=3017620422003&date__gte=2026-01-01&size=100",
+  "retrieved_on": "2026-12-30",
+  "license": "ODbL",
+  "attribution": "Open Prices / Open Food Facts; OpenStreetMap contributors",
+  "note": "Selected 18 of 44 API observations. Normalized product name and store display name; no contributor, proof or receipt data. Historical, not current offers.",
+  "items": [
+    {
+      "id": 183804,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 4025,
+      "location": {
+        "osm_name": "Carrefour",
+        "osm_address_city": "V\u00e9nissieux",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.49",
+      "currency": "EUR",
+      "date": "2026-01-10",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-01-10T19:41:41.371795Z"
+    },
+    {
+      "id": 186763,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 4315,
+      "location": {
+        "osm_name": "Auchan",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.44",
+      "currency": "EUR",
+      "date": "2026-01-20",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-01-20T12:16:45.118378Z"
+    },
+    {
+      "id": 192936,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 1920,
+      "location": {
+        "osm_name": "Centre Commercial E.Leclerc",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.36",
+      "currency": "EUR",
+      "date": "2026-01-28",
+      "price_per": null,
+      "price_is_discounted": true,
+      "duplicate_of": null,
+      "updated": "2026-01-28T10:24:52.152607Z"
+    },
+    {
+      "id": 198405,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 5015,
+      "location": {
+        "osm_name": "Diagonal",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.89",
+      "currency": "EUR",
+      "date": "2026-02-02",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-02-02T18:14:19.882491Z"
+    },
+    {
+      "id": 205651,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 1920,
+      "location": {
+        "osm_name": "Centre Commercial E.Leclerc",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "2.709",
+      "currency": "EUR",
+      "date": "2026-02-07",
+      "price_per": null,
+      "price_is_discounted": true,
+      "duplicate_of": null,
+      "updated": "2026-02-07T13:56:27.985687Z"
+    },
+    {
+      "id": 207338,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 4315,
+      "location": {
+        "osm_name": "Auchan",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.44",
+      "currency": "EUR",
+      "date": "2026-02-07",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-02-07T18:16:50.202693Z"
+    },
+    {
+      "id": 217247,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 2224,
+      "location": {
+        "osm_name": "Carrefour Market",
+        "osm_address_city": "Paris",
+        "osm_address_country_code": "FR"
+      },
+      "price": "4.99",
+      "currency": "EUR",
+      "date": "2026-02-13",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-02-13T17:01:19.338696Z"
+    },
+    {
+      "id": 217670,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 2224,
+      "location": {
+        "osm_name": "Carrefour Market",
+        "osm_address_city": "Paris",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.49",
+      "currency": "EUR",
+      "date": "2026-02-13",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-02-13T17:49:38.988197Z"
+    },
+    {
+      "id": 219523,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 1920,
+      "location": {
+        "osm_name": "Centre Commercial E.Leclerc",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.73",
+      "currency": "EUR",
+      "date": "2026-02-14",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-02-14T13:42:01.106755Z"
+    },
+    {
+      "id": 229139,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 1920,
+      "location": {
+        "osm_name": "Centre Commercial E.Leclerc",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.73",
+      "currency": "EUR",
+      "date": "2026-02-20",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-02-21T16:10:29.490715Z"
+    },
+    {
+      "id": 229229,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 1920,
+      "location": {
+        "osm_name": "Centre Commercial E.Leclerc",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.73",
+      "currency": "EUR",
+      "date": "2026-02-20",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": 229139,
+      "updated": "2026-02-21T16:13:10.321106Z"
+    },
+    {
+      "id": 242739,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 5015,
+      "location": {
+        "osm_name": "Diagonal",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.99",
+      "currency": "EUR",
+      "date": "2026-03-12",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-03-12T19:50:51.563871Z"
+    },
+    {
+      "id": 263747,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 1920,
+      "location": {
+        "osm_name": "Centre Commercial E.Leclerc",
+        "osm_address_city": "Clichy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.50",
+      "currency": "EUR",
+      "date": "2026-04-11",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-04-11T08:50:46.241121Z"
+    },
+    {
+      "id": 304769,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 6729,
+      "location": {
+        "osm_name": "Lidl",
+        "osm_address_city": "Marquette-lez-Lille",
+        "osm_address_country_code": "FR"
+      },
+      "price": "3.53",
+      "currency": "EUR",
+      "date": "2026-08-07",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-08-07T14:33:05.431472Z"
+    },
+    {
+      "id": 323211,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 3718,
+      "location": {
+        "osm_name": "Carrefour City",
+        "osm_address_city": "Nancy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "4.05",
+      "currency": "EUR",
+      "date": "2026-08-29",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-08-29T17:53:32.965705Z"
+    },
+    {
+      "id": 341942,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 7521,
+      "location": {
+        "osm_name": "Carrefour Express",
+        "osm_address_city": "Nancy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "4.45",
+      "currency": "EUR",
+      "date": "2026-10-06",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-10-06T18:38:29.512308Z"
+    },
+    {
+      "id": 360319,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 3718,
+      "location": {
+        "osm_name": "Carrefour City",
+        "osm_address_city": "Nancy",
+        "osm_address_country_code": "FR"
+      },
+      "price": "4.05",
+      "currency": "EUR",
+      "date": "2026-11-05",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-11-05T19:51:58.759987Z"
+    },
+    {
+      "id": 380507,
+      "product_code": "3017620422003",
+      "product_name": "Nutella",
+      "type": "PRODUCT",
+      "location_id": 3888,
+      "location": {
+        "osm_name": "Monoprix",
+        "osm_address_city": "Sceaux",
+        "osm_address_country_code": "FR"
+      },
+      "price": "4.39",
+      "currency": "EUR",
+      "date": "2026-12-14",
+      "price_per": null,
+      "price_is_discounted": false,
+      "duplicate_of": null,
+      "updated": "2026-12-20T21:11:17.373160Z"
+    }
+  ]
+}
